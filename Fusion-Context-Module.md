@@ -1,4 +1,3 @@
-<h1>Fusion Context Module</h1>
 <p>This folder houses the end‑to‑end fusion workflow:</p>
 <pre><code>Fusion Context/
 ├── data/

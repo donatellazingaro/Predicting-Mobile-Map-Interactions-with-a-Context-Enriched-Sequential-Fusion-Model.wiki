@@ -51,12 +51,6 @@
 <li>
 <p>[[Citation]]</p>
 </li>
-<li>
-<p>[[License]]</p>
-</li>
-<li>
-<p>[[Changelog]]</p>
-</li>
 </ul>
 <hr>
 <h1>Overview</h1>

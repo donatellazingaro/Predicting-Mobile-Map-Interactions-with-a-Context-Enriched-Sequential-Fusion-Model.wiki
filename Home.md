@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Home</h1>
 <p>Welcome to the <strong>Predicting‑Mobile‑Map‑Interactions‑with‑a‑Context‑Enriched‑Sequential‑Fusion‑Model</strong> wiki. This project studies how real‑world mobile map interaction can be <strong>predicted</strong> from a marriage of two information streams:</p>
 <ol>
 <li>

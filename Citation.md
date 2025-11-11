@@ -4,8 +4,6 @@
   author = {Zingaro, Donatella and collaborators},
   year   = {2025},
   note   = {GitHub repository},
-  howpublished = {\url{https://github.com/&lt;YOU&gt;/&lt;REPO&gt;}}
+  howpublished = {\url{https://github.com/donatellazingaro/Predicting-Mobile-Map-Interactions-with-a-Context-Enriched-Sequential-Fusion-Model}}
 }
 </code></pre>
-<p>Replace <code inline="">&lt;YOU&gt;/&lt;REPO&gt;</code> with your actual GitHub path. If a journal article is available, prefer that citation.</p>
-<hr>

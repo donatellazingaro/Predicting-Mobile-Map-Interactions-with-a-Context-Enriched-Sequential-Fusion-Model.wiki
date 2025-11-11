@@ -1,4 +1,3 @@
-<h1>Quickstart</h1>
 <pre><code class="language-bash"># 1) Clone your code repository
 git clone https://github.com/&lt;YOU&gt;/&lt;REPO&gt;.git
 cd &lt;REPO&gt;/projects/computational/"Fusion Context"
